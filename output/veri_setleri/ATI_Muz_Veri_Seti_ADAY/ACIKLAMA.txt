@@ -1,0 +1,7 @@
+Muz veri seti adayi. Kaynak: https://zenodo.org/records/17285312
+Kaynak ZIP MD5: 008b8ccb62d7a7d51ff9ffcfd698a1e5 (yerel arsivle eslesiyor).
+Banana D1-D5: toplam 82505 olcum satiri, 5 zaman serisi; bagimsiz muz sayisi bilinmiyor.
+MQ3 ve MQ135 var; MQ137, sicaklik, nem ve olgunluk etiketi sutunlari yok.
+Kaynak ortalama 23 C, 3 dakikalik olcum ve 24 saat aralik bildiriyor. Ticks sutunu milisaniye olarak yorumlandiginda dosya sureleri yaklasik 120-240 saniye; aciklamayla tam uyusmuyor.
+D1-D5 gun/dosya tanimlari tazelik sinifi yerine kullanilmamali. Gaz birimleri ve numune duzeni ayrica dogrulanmali. Ana egitim veri seti olarak henuz secilmemistir.
+CSV dosyalari degistirilmeden kopyalanmistir.

@@ -1,0 +1,10 @@
+                  precision    recall  f1-score   support
+
+         Çok iyi       0.60      0.86      0.71       900
+             İyi       0.32      0.30      0.31       960
+Kabul edilebilir       0.34      0.41      0.37       840
+        Bozulmuş       0.93      0.81      0.86      3960
+
+        accuracy                           0.69      6660
+       macro avg       0.55      0.59      0.56      6660
+    weighted avg       0.72      0.69      0.70      6660

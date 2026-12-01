@@ -1,0 +1,10 @@
+20:56:25 **** Incremental Build of configuration Debug for project BME280_F302R8 ****
+make -j12 all 
+arm-none-eabi-size  BME280_F302R8.elf 
+   text	   data	    bss	    dec	    hex	filename
+  23108	     92	   2288	  25488	   6390	BME280_F302R8.elf
+Finished building: default.size.stdout
+ 
+
+20:56:26 Build Finished. 0 errors, 0 warnings. (took 764ms)
+

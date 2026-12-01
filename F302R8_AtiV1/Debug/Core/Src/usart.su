@@ -1,0 +1,7 @@
+../Core/Src/usart.c:17:6:MX_USART2_UART_Init	8	static
+../Core/Src/usart.c:51:6:HAL_UART_MspInit	48	static
+../Core/Src/usart.c:83:6:HAL_UART_MspDeInit	16	static
+../Core/Src/usart.c:107:6:USART2_Write	16	static
+../Core/Src/usart.c:113:6:USART2_ReadByte	24	static
+../Core/Src/usart.c:125:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/usart.c:139:6:HAL_UART_ErrorCallback	16	static

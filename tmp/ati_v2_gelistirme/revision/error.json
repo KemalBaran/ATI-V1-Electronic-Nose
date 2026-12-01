@@ -1,0 +1,9 @@
+{
+  "stack": "Error: EPERM: operation not permitted, link 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\.ATI_V1_Guncellenmis.pptx.3362210c-7263-4de7-b3cb-09ddc12b102c.validated' -> 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\ATI_V1_Guncellenmis.pptx'\n    at async Object.link (node:internal/fs/promises:1774:10)\n    at async finalizePresentation (file:///C:/Users/kemal/.codex/plugins/cache/openai-primary-runtime/presentations/26.1119.11507/skills/presentations/container_tools/artifact_tool_utils.mjs:1018:5)\n    at async file:///C:/Users/kemal/OneDrive/Masa%C3%BCst%C3%BC/m%C3%BCh_tasar%C4%B1m%C4%B1/tmp/ati_v2_gelistirme/revision/finalize.mjs:13:14",
+  "message": "EPERM: operation not permitted, link 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\.ATI_V1_Guncellenmis.pptx.3362210c-7263-4de7-b3cb-09ddc12b102c.validated' -> 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\ATI_V1_Guncellenmis.pptx'",
+  "errno": -4048,
+  "code": "EPERM",
+  "syscall": "link",
+  "path": "C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\.ATI_V1_Guncellenmis.pptx.3362210c-7263-4de7-b3cb-09ddc12b102c.validated",
+  "dest": "C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\output\\sunum\\ATI_V1_Guncellenmis.pptx"
+}

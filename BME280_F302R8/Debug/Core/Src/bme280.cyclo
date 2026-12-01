@@ -1,0 +1,8 @@
+../Core/Src/bme280.c:15:26:read_registers	1
+../Core/Src/bme280.c:22:26:write_register	1
+../Core/Src/bme280.c:28:17:unsigned_le16	1
+../Core/Src/bme280.c:33:16:signed_bits	1
+../Core/Src/bme280.c:39:17:raw20	1
+../Core/Src/bme280.c:44:15:clamp	3
+../Core/Src/bme280.c:55:19:BME280_Init	14
+../Core/Src/bme280.c:112:19:BME280_Read	10

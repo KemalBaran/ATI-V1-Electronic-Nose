@@ -1,0 +1,120 @@
+Eksik veya sayısal olmayan veriden dolayı çıkarılan satır: 0
+Eğitim serileri: <StringArray>
+[      '2.Round', '3.Top_Sirloin',  '4.Tenderloin',   '5.Flap_meat',
+   '6.Striploin',     '9.Brisket', '10.Clod_Chuck',       '11.Shin',
+        '12.Fat']
+Length: 9, dtype: str
+Test serileri: <StringArray>
+['1.Inside-Outside', '7.Rib_eye', '8.Skirt_meat']
+Length: 3, dtype: str
+Eğitim satırı: 19980 Test satırı: 6660
+Sınıf dağılımı:
+        Eğitim  Test
+Label              
+1        2640   900
+2        3180   960
+3        2280   840
+4       11880  3960
+
+Basit yöntem doğruluğu: %59.46
+
+Ayarlar deneniyor: 3_sensor_random_forest
+Seçilen ayarlar: {'class_weight': 'balanced', 'max_depth': None}
+Doğrulama macro F1: 0.545
+Test doğruluğu: %59.92
+                  precision    recall  f1-score   support
+
+         Çok iyi       0.47      0.81      0.60       900
+             İyi       0.26      0.31      0.28       960
+Kabul edilebilir       0.05      0.03      0.04       840
+        Bozulmuş       0.84      0.74      0.79      3960
+
+        accuracy                           0.60      6660
+       macro avg       0.41      0.47      0.43      6660
+    weighted avg       0.61      0.60      0.59      6660
+
+Karışıklık matrisi (satır: gerçek, sütun: tahmin):
+                   Çok iyi  İyi  Kabul edilebilir  Bozulmuş
+Çok iyi               725  165                10         0
+İyi                   361  294               189       116
+Kabul edilebilir      168  185                27       460
+Bozulmuş              273  466               276      2945
+
+Ayarlar deneniyor: 3_sensor_svm
+Seçilen ayarlar: {'svc__C': 1.0, 'svc__class_weight': None}
+Doğrulama macro F1: 0.524
+Test doğruluğu: %45.92
+                  precision    recall  f1-score   support
+
+         Çok iyi       0.27      0.82      0.41       900
+             İyi       0.58      0.43      0.49       960
+Kabul edilebilir       0.21      0.23      0.22       840
+        Bozulmuş       0.76      0.43      0.55      3960
+
+        accuracy                           0.46      6660
+       macro avg       0.45      0.48      0.42      6660
+    weighted avg       0.60      0.46      0.48      6660
+
+Karışıklık matrisi (satır: gerçek, sütun: tahmin):
+                   Çok iyi  İyi  Kabul edilebilir  Bozulmuş
+Çok iyi               742  158                 0         0
+İyi                   360  411                41       148
+Kabul edilebilir      240    0               197       403
+Bozulmuş             1399  141               712      1708
+
+Ayarlar deneniyor: 11_sensor_random_forest
+Seçilen ayarlar: {'class_weight': 'balanced', 'max_depth': None}
+Doğrulama macro F1: 0.673
+Test doğruluğu: %69.22
+                  precision    recall  f1-score   support
+
+         Çok iyi       0.60      0.86      0.71       900
+             İyi       0.32      0.30      0.31       960
+Kabul edilebilir       0.34      0.41      0.37       840
+        Bozulmuş       0.93      0.81      0.86      3960
+
+        accuracy                           0.69      6660
+       macro avg       0.55      0.59      0.56      6660
+    weighted avg       0.72      0.69      0.70      6660
+
+Karışıklık matrisi (satır: gerçek, sütun: tahmin):
+                   Çok iyi  İyi  Kabul edilebilir  Bozulmuş
+Çok iyi               775  125                 0         0
+İyi                   425  289               165        81
+Kabul edilebilir       40  287               343       170
+Bozulmuş               48  206               503      3203
+
+Ayarlar deneniyor: 11_sensor_svm
+Seçilen ayarlar: {'svc__C': 1.0, 'svc__class_weight': None}
+Doğrulama macro F1: 0.524
+Test doğruluğu: %59.71
+                  precision    recall  f1-score   support
+
+         Çok iyi       0.36      0.84      0.50       900
+             İyi       0.34      0.22      0.27       960
+Kabul edilebilir       0.38      0.41      0.39       840
+        Bozulmuş       0.89      0.67      0.77      3960
+
+        accuracy                           0.60      6660
+       macro avg       0.49      0.54      0.48      6660
+    weighted avg       0.67      0.60      0.61      6660
+
+Karışıklık matrisi (satır: gerçek, sütun: tahmin):
+                   Çok iyi  İyi  Kabul edilebilir  Bozulmuş
+Çok iyi               753  147                 0         0
+İyi                   480  214               162       104
+Kabul edilebilir      240   18               342       240
+Bozulmuş              635  251               406      2668
+
+Sonuç özeti (değerler 0 ile 1 arasında):
+    Sensor         Model  Test_dogruluk  Test_macro_F1  Dogrulama_macro_F1                                         Ayarlar
+ 3_sensor  hep_cogunluk       0.594595       0.186441                 NaN                                             NaN
+ 3_sensor random_forest       0.599249       0.427267            0.544920 {'class_weight': 'balanced', 'max_depth': None}
+ 3_sensor           svm       0.459159       0.417298            0.524191      {'svc__C': 1.0, 'svc__class_weight': None}
+11_sensor random_forest       0.692192       0.563162            0.673069 {'class_weight': 'balanced', 'max_depth': None}
+11_sensor           svm       0.597147       0.481513            0.523604      {'svc__C': 1.0, 'svc__class_weight': None}
+
+Sonuç klasörü: C:\Users\kemal\OneDrive\Masaüstü\müh_tasarımı\output\dana_eti_karsilastirma
+11 sensör sonucu yalnız karşılaştırmadır; üç sensörlü donanımda kullanılamaz.
+Bu test daha önce incelendi; sonuçlar geliştirme karşılaştırmasıdır.
+Son başarıyı değerlendirmek için yeni, bağımsız ölçüm serileri gerekir.

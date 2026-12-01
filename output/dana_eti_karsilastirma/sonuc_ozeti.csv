@@ -1,0 +1,6 @@
+﻿Sensor,Model,Test_dogruluk,Test_macro_F1,Dogrulama_macro_F1,Ayarlar
+3_sensor,hep_cogunluk,0.5945945945945946,0.1864406779661017,,
+3_sensor,random_forest,0.5992492492492493,0.42726743106994525,0.5449200231617347,"{'class_weight': 'balanced', 'max_depth': None}"
+3_sensor,svm,0.45915915915915917,0.41729802166374497,0.5241906807766207,"{'svc__C': 1.0, 'svc__class_weight': None}"
+11_sensor,random_forest,0.6921921921921922,0.5631621410935392,0.6730690862675718,"{'class_weight': 'balanced', 'max_depth': None}"
+11_sensor,svm,0.5971471471471471,0.4815128822769428,0.5236039452618297,"{'svc__C': 1.0, 'svc__class_weight': None}"

@@ -1,0 +1,4 @@
+Hedef yaklaşık %80/%20; gerçek eğitim oranı %83.33, test oranı %16.67.
+Bunlar daha önce incelenmiş serilerdir; yeni ve bağımsız test değildir.
+Test ayrımı değiştiği için önceki yüzdelerle doğrudan iyileşme kıyası yapılmaz.
+11 sensörlü modeller üç sensörlü donanımda kullanılamaz.

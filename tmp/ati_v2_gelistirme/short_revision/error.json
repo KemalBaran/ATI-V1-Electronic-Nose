@@ -1,0 +1,9 @@
+{
+  "stack": "Error: EPERM: operation not permitted, link 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\.validated.pptx.8c0da3fa-842d-4b02-ab76-f5186fed891e.validated' -> 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\validated.pptx'\n    at async Object.link (node:internal/fs/promises:1774:10)\n    at async finalizePresentation (file:///C:/Users/kemal/.codex/plugins/cache/openai-primary-runtime/presentations/26.1123.11515/skills/presentations/container_tools/artifact_tool_utils.mjs:1018:5)\n    at async file:///C:/Users/kemal/OneDrive/Masa%C3%BCst%C3%BC/m%C3%BCh_tasar%C4%B1m%C4%B1/tmp/ati_v2_gelistirme/short_revision/finalize.mjs:13:14",
+  "message": "EPERM: operation not permitted, link 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\.validated.pptx.8c0da3fa-842d-4b02-ab76-f5186fed891e.validated' -> 'C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\validated.pptx'",
+  "errno": -4048,
+  "code": "EPERM",
+  "syscall": "link",
+  "path": "C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\.validated.pptx.8c0da3fa-842d-4b02-ab76-f5186fed891e.validated",
+  "dest": "C:\\Users\\kemal\\OneDrive\\Masaüstü\\müh_tasarımı\\tmp\\ati_v2_gelistirme\\short_revision\\delivery\\validated.pptx"
+}

@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>C:\Users\kemal\OneDrive\Masaüstü\müh_tasarımı\ATI_KiCad\ATI_Elektrik.kicad_sch</source>
+    <date>2026-11-22T22:49:16</date>
+    <tool>Eeschema 10.0.5</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>ATI - Elektrik Altyapisi</title>
+        <company>Akilli Tazelik Izleme</company>
+        <rev>1.0</rev>
+        <date>2026-11-22</date>
+        <source>ATI_Elektrik.kicad_sch</source>
+        <comment number="1" value="Modul baglanti semasi / prototip"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="A1">
+      <value>NUCLEO-F302R8</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="NUCLEO_F302R8" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9343c78e-6803-49ce-9c8a-6a07321b4cd0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="PA0"/>
+            <pin num="PA1"/>
+            <pin num="PA4"/>
+            <pin num="PC0"/>
+            <pin num="PB0"/>
+            <pin num="PA15"/>
+            <pin num="PB7"/>
+            <pin num="3V3"/>
+            <pin num="GND"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C1">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4a1063d-2921-453f-8715-6eae1bc01ceb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bac41d10-e0df-4dc8-af09-7b5e6ac436f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48d2e4e4-07c1-4535-9344-27aa6b512a50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bb9c1cf5-2d8d-4058-86f3-f6031bd3eb79</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f8aff545-aa4a-4857-bf4d-ef7e191071ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>470u / ≥10V</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb84984e-df4f-4b8d-8ad2-f97ccb6205e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25c4b930-6dc7-4d7d-852e-644d7676b100</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fc42710-70bc-40a3-9df8-1b7c5914c181</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4735880c-b0dc-4e52-9c37-1f674528ec3e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e56dadd-cf55-4b56-8218-678290519497</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc1ce917-261c-4105-9148-77d02f64c6b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="C" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f7fbbb5c-4cad-436e-b883-bdcad75e6eea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>Akıma göre seç</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="Fuse" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14b87ade-454e-453d-ac17-449d3fb084d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>5V DC / 2A</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="DC_Input" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54092f7c-ae97-40fc-a256-c7c6b0477dab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>12k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f3cdbff-76d1-45bb-90b2-7523d88994ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>18k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab3794e7-b4cd-476a-9796-a2b65ae24b00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>12k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ae75423-d8e7-449d-a419-12651af17201</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>18k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b9802f3-6629-400e-a07f-5ce34374351c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>12k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9fc5cce-a929-4950-bef0-0174d17252d6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>18k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fa0751d-719e-43a0-a6b6-db17b8079c94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>12k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a08ad1f-137e-413d-b8da-8d1cf2d4d56c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>18k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>48628d7b-dd49-4061-a479-869bf09c3f5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>12k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>387124e2-9e30-4960-bd8a-fb44e919f2b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>18k / 1%</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1d988359-d849-46b7-a063-7ea426173790</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>4k7 *</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6bf1cdb1-a5e1-4ff2-a35f-e0de87eda222</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>4k7 *</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="R" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68d953dc-5c40-4834-a3a9-a178bf8d3358</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="SW1">
+      <value>Aç / Kapat</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="Switch" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>600e1b24-ab7d-4f82-9340-24f2a5d86bf9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>MQ3 / 5V modül</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="MQ_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a094b71-0d3f-4a2d-ac90-4be287749040</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+            <pin num="AO"/>
+            <pin num="DO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>MQ135 / 5V modül</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="MQ_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90d9cf12-3886-45b9-876c-85c8eab43227</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+            <pin num="AO"/>
+            <pin num="DO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>MQ137 / 5V modül</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="MQ_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcf3e8dd-c6c6-4a18-b15c-e124b80e58fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+            <pin num="AO"/>
+            <pin num="DO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>MQ4 / 5V modül</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="MQ_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d71fad7e-9293-4655-b8e6-1f2f7fbf02a5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+            <pin num="AO"/>
+            <pin num="DO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>MQ5 / 5V modül</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="MQ_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62eb15ad-6303-4e50-9105-335fbc1533f8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="VCC"/>
+            <pin num="GND"/>
+            <pin num="AO"/>
+            <pin num="DO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>BME280 / 3V3</value>
+      <fields>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ATI" part="BME280_Module" description=""/>
+      <property name="Sheetname" value="ATI_Elektrik"/>
+      <property name="Sheetfile" value="ATI_Elektrik.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7a5ed826-5db2-4b7c-9e09-eca1d559cb18</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="SCL"/>
+            <pin num="SDA"/>
+            <pin num="VDD"/>
+            <pin num="GND"/>
+            <pin num="CSB"/>
+            <pin num="SDO"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ATI" part="BME280_Module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BME280_Module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="CSB" name="CSB" type="input"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="SCL" name="SCL" type="input"/>
+        <pin num="SDA" name="SDA" type="bidirectional"/>
+        <pin num="SDO" name="SDO" type="input"/>
+        <pin num="VDD" name="VDD/IO" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="DC_Input">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DC_Input</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="+5V" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="Fuse">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="MQ_Module">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MQ_Module</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="AO" name="AO" type="output"/>
+        <pin num="DO" name="DO" type="output"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="VCC" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="NUCLEO_F302R8">
+      <fields>
+        <field name="Reference">A</field>
+        <field name="Value">NUCLEO_F302R8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="3V3" name="3V3" type="power_out"/>
+        <pin num="GND" name="GND" type="power_in"/>
+        <pin num="PA0" name="PA0_/_ADC1_IN1" type="input"/>
+        <pin num="PA1" name="PA1_/_ADC1_IN2" type="input"/>
+        <pin num="PA4" name="PA4_/_ADC1_IN5" type="input"/>
+        <pin num="PA15" name="PA15_/_SCL" type="open_collector"/>
+        <pin num="PB0" name="PB0_/_ADC1_IN11" type="input"/>
+        <pin num="PB7" name="PB7_/_SDA" type="bidirectional"/>
+        <pin num="PC0" name="PC0_/_ADC1_IN6" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ATI" part="Switch">
+      <fields>
+        <field name="Reference">SW</field>
+        <field name="Value">Switch</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ATI">
+      <uri>${KIPRJMOD}/ATI.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3" class="Default">
+      <node ref="A1" pin="3V3" pinfunction="3V3_3V3" pintype="power_out"/>
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U6" pin="CSB" pinfunction="CSB_CSB" pintype="input"/>
+      <node ref="U6" pin="VDD" pinfunction="VDD/IO_VDD" pintype="power_in"/>
+    </net>
+    <net code="2" name="/+5V_MQ" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="SW1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+      <node ref="U2" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+      <node ref="U3" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+      <node ref="U4" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+      <node ref="U5" pin="VCC" pinfunction="VCC_VCC" pintype="power_in"/>
+    </net>
+    <net code="3" name="/ADC_MQ3" class="Default">
+      <node ref="A1" pin="PA0" pinfunction="PA0_/_ADC1_IN1_PA0" pintype="input"/>
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/ADC_MQ4" class="Default">
+      <node ref="A1" pin="PC0" pinfunction="PC0_/_ADC1_IN6_PC0" pintype="input"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/ADC_MQ5" class="Default">
+      <node ref="A1" pin="PB0" pinfunction="PB0_/_ADC1_IN11_PB0" pintype="input"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/ADC_MQ135" class="Default">
+      <node ref="A1" pin="PA1" pinfunction="PA1_/_ADC1_IN2_PA1" pintype="input"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/ADC_MQ137" class="Default">
+      <node ref="A1" pin="PA4" pinfunction="PA4_/_ADC1_IN5_PA4" pintype="input"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="8" name="/AO_MQ3" class="Default">
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="U1" pin="AO" pinfunction="AO_AO" pintype="output"/>
+    </net>
+    <net code="9" name="/AO_MQ4" class="Default">
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U4" pin="AO" pinfunction="AO_AO" pintype="output"/>
+    </net>
+    <net code="10" name="/AO_MQ5" class="Default">
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U5" pin="AO" pinfunction="AO_AO" pintype="output"/>
+    </net>
+    <net code="11" name="/AO_MQ135" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U2" pin="AO" pinfunction="AO_AO" pintype="output"/>
+    </net>
+    <net code="12" name="/AO_MQ137" class="Default">
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U3" pin="AO" pinfunction="AO_AO" pintype="output"/>
+    </net>
+    <net code="13" name="/GND" class="Default">
+      <node ref="A1" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U2" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U3" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U4" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U5" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U6" pin="GND" pinfunction="GND_GND" pintype="power_in"/>
+      <node ref="U6" pin="SDO" pinfunction="SDO_SDO" pintype="input"/>
+    </net>
+    <net code="14" name="/I2C_SCL" class="Default">
+      <node ref="A1" pin="PA15" pinfunction="PA15_/_SCL_PA15" pintype="open_collector"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U6" pin="SCL" pinfunction="SCL_SCL" pintype="input"/>
+    </net>
+    <net code="15" name="/I2C_SDA" class="Default">
+      <node ref="A1" pin="PB7" pinfunction="PB7_/_SDA_PB7" pintype="bidirectional"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="U6" pin="SDA" pinfunction="SDA_SDA" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="Net-(F1-Pad2)" class="Default">
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="SW1" pin="1" pintype="passive"/>
+    </net>
+    <net code="17" name="Net-(J1-+5V)" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="+5V_1" pintype="passive"/>
+    </net>
+    <net code="18" name="unconnected-(U1-PadDO)" class="Default">
+      <node ref="U1" pin="DO" pinfunction="DO_DO" pintype="output+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(U2-PadDO)" class="Default">
+      <node ref="U2" pin="DO" pinfunction="DO_DO" pintype="output+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U3-PadDO)" class="Default">
+      <node ref="U3" pin="DO" pinfunction="DO_DO" pintype="output+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U4-PadDO)" class="Default">
+      <node ref="U4" pin="DO" pinfunction="DO_DO" pintype="output+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(U5-PadDO)" class="Default">
+      <node ref="U5" pin="DO" pinfunction="DO_DO" pintype="output+no_connect"/>
+    </net>
+  </nets>
+</export>

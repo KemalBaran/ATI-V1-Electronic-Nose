@@ -1,0 +1,321 @@
+{
+  "sklearn_version": "1.9.1",
+  "train_rows": 22200,
+  "test_rows": 4440,
+  "dropped_rows": 0,
+  "train_series": [
+    "1.Inside-Outside",
+    "10.Clod_Chuck",
+    "11.Shin",
+    "12.Fat",
+    "2.Round",
+    "3.Top_Sirloin",
+    "4.Tenderloin",
+    "5.Flap_meat",
+    "6.Striploin",
+    "9.Brisket"
+  ],
+  "test_series": [
+    "7.Rib_eye",
+    "8.Skirt_meat"
+  ],
+  "sensors": {
+    "3_sensor": [
+      "MQ3",
+      "MQ135",
+      "MQ137"
+    ],
+    "5_sensor": [
+      "MQ3",
+      "MQ135",
+      "MQ137",
+      "MQ4",
+      "MQ5"
+    ]
+  },
+  "results": [
+    {
+      "model": "3_sensor_extra_trees",
+      "accuracy": 0.6722972972972973,
+      "macro_f1": 0.4552727128491401
+    },
+    {
+      "model": "3_sensor_lojistik_regresyon",
+      "accuracy": 0.49864864864864866,
+      "macro_f1": 0.43000193794106556
+    },
+    {
+      "model": "5_sensor_extra_trees",
+      "accuracy": 0.6698198198198199,
+      "macro_f1": 0.45118287698152615
+    },
+    {
+      "model": "5_sensor_lojistik_regresyon",
+      "accuracy": 0.7164414414414414,
+      "macro_f1": 0.5862859586889931
+    }
+  ],
+  "reports": {
+    "3_sensor_extra_trees": {
+      "Çok iyi": {
+        "precision": 0.3878787878787879,
+        "recall": 0.96,
+        "f1-score": 0.5525179856115108,
+        "support": 600.0
+      },
+      "İyi": {
+        "precision": 0.5254237288135594,
+        "recall": 0.34444444444444444,
+        "f1-score": 0.4161073825503356,
+        "support": 720.0
+      },
+      "Kabul edilebilir": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 480.0
+      },
+      "Bozulmuş": {
+        "precision": 0.8893004115226337,
+        "recall": 0.8185606060606061,
+        "f1-score": 0.852465483234714,
+        "support": 2640.0
+      },
+      "accuracy": 0.6722972972972973,
+      "macro avg": {
+        "precision": 0.45065073205374523,
+        "recall": 0.5307512626262627,
+        "f1-score": 0.4552727128491401,
+        "support": 4440.0
+      },
+      "weighted avg": {
+        "precision": 0.6663931179938712,
+        "recall": 0.6722972972972973,
+        "f1-score": 0.6490128339060345,
+        "support": 4440.0
+      },
+      "confusion_matrix": [
+        [
+          576,
+          24,
+          0,
+          0
+        ],
+        [
+          370,
+          248,
+          52,
+          50
+        ],
+        [
+          185,
+          76,
+          0,
+          219
+        ],
+        [
+          354,
+          124,
+          1,
+          2161
+        ]
+      ]
+    },
+    "3_sensor_lojistik_regresyon": {
+      "Çok iyi": {
+        "precision": 0.3699927166788055,
+        "recall": 0.8466666666666667,
+        "f1-score": 0.5149518499746579,
+        "support": 600.0
+      },
+      "İyi": {
+        "precision": 0.40576923076923077,
+        "recall": 0.29305555555555557,
+        "f1-score": 0.3403225806451613,
+        "support": 720.0
+      },
+      "Kabul edilebilir": {
+        "precision": 0.15970287836583102,
+        "recall": 0.35833333333333334,
+        "f1-score": 0.22093770070648683,
+        "support": 480.0
+      },
+      "Bozulmuş": {
+        "precision": 0.9,
+        "recall": 0.5011363636363636,
+        "f1-score": 0.6437956204379562,
+        "support": 2640.0
+      },
+      "accuracy": 0.49864864864864866,
+      "macro avg": {
+        "precision": 0.4588662064534669,
+        "recall": 0.4997979797979798,
+        "f1-score": 0.43000193794106556,
+        "support": 4440.0
+      },
+      "weighted avg": {
+        "precision": 0.6681997427425064,
+        "recall": 0.49864864864864866,
+        "f1-score": 0.5314580861136552,
+        "support": 4440.0
+      },
+      "confusion_matrix": [
+        [
+          508,
+          92,
+          0,
+          0
+        ],
+        [
+          360,
+          211,
+          70,
+          79
+        ],
+        [
+          240,
+          0,
+          172,
+          68
+        ],
+        [
+          265,
+          217,
+          835,
+          1323
+        ]
+      ]
+    },
+    "5_sensor_extra_trees": {
+      "Çok iyi": {
+        "precision": 0.5203816131830009,
+        "recall": 1.0,
+        "f1-score": 0.6845407872219053,
+        "support": 600.0
+      },
+      "İyi": {
+        "precision": 0.28524590163934427,
+        "recall": 0.24166666666666667,
+        "f1-score": 0.26165413533834586,
+        "support": 720.0
+      },
+      "Kabul edilebilir": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 480.0
+      },
+      "Bozulmuş": {
+        "precision": 0.8853118712273642,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8585365853658536,
+        "support": 2640.0
+      },
+      "accuracy": 0.6698198198198199,
+      "macro avg": {
+        "precision": 0.4227348465124273,
+        "recall": 0.51875,
+        "f1-score": 0.45118287698152615,
+        "support": 4440.0
+      },
+      "weighted avg": {
+        "precision": 0.6429795849392724,
+        "recall": 0.6698198198198199,
+        "f1-score": 0.6454171250321183,
+        "support": 4440.0
+      },
+      "confusion_matrix": [
+        [
+          600,
+          0,
+          0,
+          0
+        ],
+        [
+          419,
+          174,
+          82,
+          45
+        ],
+        [
+          134,
+          106,
+          0,
+          240
+        ],
+        [
+          0,
+          330,
+          110,
+          2200
+        ]
+      ]
+    },
+    "5_sensor_lojistik_regresyon": {
+      "Çok iyi": {
+        "precision": 0.5946215139442231,
+        "recall": 0.995,
+        "f1-score": 0.7443890274314214,
+        "support": 600.0
+      },
+      "İyi": {
+        "precision": 0.22346368715083798,
+        "recall": 0.2222222222222222,
+        "f1-score": 0.22284122562674094,
+        "support": 720.0
+      },
+      "Kabul edilebilir": {
+        "precision": 0.44776119402985076,
+        "recall": 0.5,
+        "f1-score": 0.47244094488188976,
+        "support": 480.0
+      },
+      "Bozulmuş": {
+        "precision": 1.0,
+        "recall": 0.8272727272727273,
+        "f1-score": 0.9054726368159204,
+        "support": 2640.0
+      },
+      "accuracy": 0.7164414414414414,
+      "macro avg": {
+        "precision": 0.566461598781228,
+        "recall": 0.6361237373737374,
+        "f1-score": 0.5862859586889931,
+        "support": 4440.0
+      },
+      "weighted avg": {
+        "precision": 0.7595928234796093,
+        "recall": 0.7164414414414414,
+        "f1-score": 0.7261933589296043,
+        "support": 4440.0
+      },
+      "confusion_matrix": [
+        [
+          597,
+          3,
+          0,
+          0
+        ],
+        [
+          367,
+          160,
+          193,
+          0
+        ],
+        [
+          40,
+          200,
+          240,
+          0
+        ],
+        [
+          0,
+          353,
+          103,
+          2184
+        ]
+      ]
+    }
+  },
+  "note": "Same previously inspected test series; exploratory comparison, not a new independent test. Fixed settings from the three-sensor baseline; no tuning on test data. No hardware validation."
+}

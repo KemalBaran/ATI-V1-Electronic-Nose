@@ -1,0 +1,7 @@
+../Core/Src/adc.c:16:6:MX_ADC1_Init	40	static
+../Core/Src/adc.c:77:6:HAL_ADC_MspInit	56	static
+../Core/Src/adc.c:101:6:HAL_ADC_MspDeInit	16	static
+../Core/Src/adc.c:115:6:ADC_StartMq	8	static
+../Core/Src/adc.c:127:6:ADC_FinishMq	24	static
+../Core/Src/adc.c:146:6:HAL_ADC_ConvCpltCallback	16	static
+../Core/Src/adc.c:154:6:HAL_ADC_ErrorCallback	16	static

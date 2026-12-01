@@ -1,0 +1,39 @@
+ATİ — KiCad bağlantı şeması
+Ana dosya: ATI_Elektrik.kicad_pro; şema: ATI_Elektrik.kicad_sch
+ATI.kicad_sym ve sym-lib-table proje ile birlikte tutulmalıdır.
+
+Bu proje, önceki çizimin düzenlenebilir modül bağlantı şemasıdır.
+PCB tasarımı değildir. NUCLEO ve sensör modülleri işlevsel bağlantı uçlarıyla
+gösterilmiştir; pin numaraları fiziksel konnektör sıra numaraları değildir.
+Footprint atanmamıştır. Satın alınan modüldeki uç sırası doğrulanmalıdır.
+MQ modülleri 5 V VCC/GND/AO/DO arayüzlü varsayılmıştır; çıplak altı bacaklı
+MQ sensörünün devresi değildir. DO uçları kullanılmaz.
+
+Önerilen eşleme:
+MQ3 -> 12k/18k bölücü + 100n -> PA0 / ADC1_IN1
+MQ135 -> 12k/18k bölücü + 100n -> PA1 / ADC1_IN2
+MQ137 -> 12k/18k bölücü + 100n -> PA4 / ADC1_IN5
+MQ4 -> 12k/18k bölücü + 100n -> PC0 / ADC1_IN6
+MQ5 -> 12k/18k bölücü + 100n -> PB0 / ADC1_IN11
+BME280 SCL -> PA15; SDA -> PB7; VDD ve VDDIO -> 3V3; GND -> GND.
+CSB -> 3V3; SDO -> GND (0x76). Pull-up dirençleri modülde varsa eklenmez.
+NUCLEO USB/ST-LINK ile beslenir; harici 5 V kartın 5 V ucuna bağlanmaz.
+Tüm GND uçları ortaktır. Bilgisayarla seri bağlantı kartın ST-LINK VCP
+yolunu kullanır (USART2 PA2/PA3); kart köprü ayarları kontrol edilmelidir.
+
+5 V / 2 A başlangıç güç bütçesidir. Gerçek modül akımları ve kalkış akımı
+ölçülmeli; F1 kablo ve yüke uygun seçilmelidir. C6 470 uF, en az 10 V;
+elektrolitikse artı ucu +5V_MQ hattına bağlanır. Diğer C'ler 100 nF.
+Bölücü sensör AO çıkışını yükler; kalibrasyon ve ADC yerleşme süresi
+kontrol edilmelidir. NUCLEO enerjisizken AO gerilimi uygulanmamalıdır.
+
+Mevcut ati_v1 kodu değiştirilmedi. İlk iki ADC rank aynı IN1 diferansiyel
+kanalında. Önerilen devre için 1,2,5,6,11 kanalları single-ended seçilmeli.
+ERC sonucu yalnız sembol/net tutarlılığını kontrol eder; donanım doğrulaması değildir.
+
+Kaynaklar:
+ati_v1/ati_v1.ioc ve Core/Src/main.c
+output/elektrik_semasi/ATI_elektrik_semasi.png
+https://www.st.com/resource/en/datasheet/stm32f302r8.pdf
+https://www.st.com/resource/en/user_manual/um1724-stm32-nucleo64-boards-mb1136-stmicroelectronics.pdf
+https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf

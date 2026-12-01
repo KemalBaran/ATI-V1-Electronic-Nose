@@ -1,0 +1,30 @@
+D1: 27707 satır -> 240 pencere -> sınıf: HAM
+D2: 12347 satır -> 115 pencere -> sınıf: HAM
+D3: 13395 satır -> 121 pencere -> sınıf: OLGUN
+D4: 14369 satır -> 121 pencere -> sınıf: OLGUN
+D5: 14687 satır -> 128 pencere -> sınıf: KÖTÜ (çürümeye yakın)
+Toplam pencere: 725 | sınıf dağılımı: {'HAM': 355, 'OLGUN': 242, 'KÖTÜ (çürümeye yakın)': 128}
+
+=== Test 1: Bir gün tamamen dışarıda (model o günü hiç görmedi) ===
+Lojistik Regresyon       D1=%100.0  D2=%  4.3  D3=%  0.0  D4=%  0.0   ortalama=%26.1
+Random Forest            D1=%  0.0  D2=%  0.0  D3=%  0.0  D4=%  0.0   ortalama=%0.0
+Hist. Gradient Boosting  D1=%  0.0  D2=%  0.0  D3=%  0.0  D4=%  0.0   ortalama=%0.0
+
+=== Test 2: Aynı günün görülmemiş zaman bloğu (5 blok, D5 dahil; iyimser) ===
+Lojistik Regresyon       doğruluk=%89.0
+Random Forest            doğruluk=%90.1
+Hist. Gradient Boosting  doğruluk=%82.6
+
+Seçilen model: Random Forest
+
+!! UYARI: Test 1 (yeni gün) sonuçları çok düşük. Model şu an 'bilinen oturumların 
+   başka anlarını' tanıyor; YENİ bir muz/gün için güvenilir DEĞİL. Test 2 oranı iyimserdir. 
+   Gerçek bir sonuç için farklı muzlarla/günlerde, gerçek durumuna göre etiketli yeni ölçüm gerekir.
+
+Karışıklık matrisi (Test 2, satır=gerçek, sütun=tahmin: HAM, OLGUN, KÖTÜ):
+[[355   0   0]
+ [ 23 195  24]
+ [  0  25 103]]
+
+Model kaydedildi: C:\Users\kemal\OneDrive\Masaüstü\müh_tasarımı\output\muz_ham_olgun_kotu\muz_ham_olgun_kotu.joblib
+Örnek tahmin: ('OLGUN', {'HAM': 0.11, 'OLGUN': 0.89, 'KÖTÜ (çürümeye yakın)': 0.0}) | gerçek: OLGUN
