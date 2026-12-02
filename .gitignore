@@ -1,0 +1,25 @@
+# Sunumlar, raporlar ve geçici sunum dosyaları
+/bulunan_eski_sunumlar/
+/output/sunum/
+/output/pdf/
+/.chart-data-*/
+*.[pP][pP][tT]
+*.[pP][pP][tT][xXmM]
+*.[pP][pP][sS]
+*.[pP][pP][sS][xXmM]
+*.[oO][dD][pP]
+*.[pP][dD][fF]
+*.[dD][oO][cC]
+*.[dD][oO][cC][xXmM]
+
+# Geçici dosyalar ve derleme çıktıları
+tmp/
+.metadata/
+**/Debug/
+__pycache__/
+*.py[cod]
+.venv/
+/denemeler/output/
+
+# GitHub deposundan kaldırılan yerel GPIO denemesi
+/F302r8_gpipo/
