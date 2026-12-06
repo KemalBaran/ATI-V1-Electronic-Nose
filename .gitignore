@@ -38,3 +38,7 @@ __pycache__/
 
 # GitHub deposundan kaldırılan yerel GPIO denemesi
 /F302r8_gpipo/
+
+# Fan testinin yerel hata ayıklama ayarı ve önceki kaynak kopyası
+/ATI_Fan_Test/ATI_Fan_Test Debug.launch
+/denemeler/STM32_Fan_Test/

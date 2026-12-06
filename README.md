@@ -7,6 +7,7 @@ ATİ (Akıllı Tazelik İzleme), gaz sensörlerinden alınan ölçümlerle gıda
 | Klasör | İçerik |
 | --- | --- |
 | [`F302R8_AtiV1/`](F302R8_AtiV1/) | STM32F302R8 için ana yazılım. MQ3, MQ4, MQ5, MQ135, MQ137 ve BME280 ölçümlerini okur. |
+| [`ATI_Fan_Test/`](ATI_Fan_Test/) | NUCLEO-F302R8 için bağımsız 25 kHz PWM fan testi. |
 | [`ATI_KiCad/`](ATI_KiCad/) | KiCad şeması, sembol kütüphanesi ve bağlantı notları. |
 | [`ölçümdegerleri/`](%C3%B6l%C3%A7%C3%BCmdegerleri/) | 5 Aralık 2026 tarihinde kaydedilen üç iç ve dış ortam ölçüm oturumu. |
 | [`denemeler/`](denemeler/) | Dana eti veri seti ve Python eğitim ve karşılaştırma betikleri. |
