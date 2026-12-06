@@ -1,7 +1,0 @@
-../Core/Src/main.c:67:13:serial_write	1
-../Core/Src/main.c:79:5:main	4
-../Core/Src/main.c:154:6:SystemClock_Config	4
-../Core/Src/main.c:200:13:MX_I2C1_Init	4
-../Core/Src/main.c:248:13:MX_USART2_UART_Init	2
-../Core/Src/main.c:283:13:MX_GPIO_Init	1
-../Core/Src/main.c:325:6:Error_Handler	1

@@ -1,3 +1,0 @@
-../Core/Src/clock_rtc.c:9:6:ClockRtc_Init	120	static,ignoring_inline_asm
-../Core/Src/clock_rtc.c:59:6:ClockRtc_SetTime	40	static
-../Core/Src/clock_rtc.c:77:10:ClockRtc_SecondsOfDay	32	static

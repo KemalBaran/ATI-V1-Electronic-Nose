@@ -1,8 +1,0 @@
-../Core/Src/bme280.c:15:26:read_registers	40	static
-../Core/Src/bme280.c:22:26:write_register	32	static
-../Core/Src/bme280.c:28:17:unsigned_le16	16	static
-../Core/Src/bme280.c:33:16:signed_bits	24	static
-../Core/Src/bme280.c:39:17:raw20	16	static
-../Core/Src/bme280.c:44:15:clamp	32	static
-../Core/Src/bme280.c:55:19:BME280_Init	64	static
-../Core/Src/bme280.c:112:19:BME280_Read	152	static

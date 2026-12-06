@@ -1,0 +1,2 @@
+# Paylaşılan ölçüm dosyalarının özgün satır sonlarını koru.
+ölçümdegerleri/*.csv -text whitespace=cr-at-eol

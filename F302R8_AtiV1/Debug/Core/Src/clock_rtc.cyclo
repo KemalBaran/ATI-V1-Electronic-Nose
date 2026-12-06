@@ -1,3 +1,0 @@
-../Core/Src/clock_rtc.c:9:6:ClockRtc_Init	7
-../Core/Src/clock_rtc.c:59:6:ClockRtc_SetTime	6
-../Core/Src/clock_rtc.c:77:10:ClockRtc_SecondsOfDay	5

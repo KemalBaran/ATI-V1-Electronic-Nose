@@ -16,10 +16,25 @@
 tmp/
 .metadata/
 **/Debug/
+**/Release/
+**/.settings/language.settings.xml
+*.kicad_prl
+*.kicad_sch-bak
+*.hex
 __pycache__/
 *.py[cod]
 .venv/
 /denemeler/output/
+/kayitlar/
+
+# Yerelde üretilen paketler, eğitim çıktıları ve arşiv kopyaları
+*.pyz
+*.joblib
+/*.zip
+/denemeler/tavukarchive (1).zip
+/output/veri_setleri/*_ADAY.zip
+/output/ClawAktarim/
+/output/*_gunlugu.txt
 
 # GitHub deposundan kaldırılan yerel GPIO denemesi
 /F302r8_gpipo/

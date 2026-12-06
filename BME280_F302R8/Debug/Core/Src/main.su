@@ -1,7 +1,0 @@
-../Core/Src/main.c:67:13:serial_write	16	static
-../Core/Src/main.c:79:5:main	184	static
-../Core/Src/main.c:154:6:SystemClock_Config	120	static
-../Core/Src/main.c:200:13:MX_I2C1_Init	8	static
-../Core/Src/main.c:248:13:MX_USART2_UART_Init	8	static
-../Core/Src/main.c:283:13:MX_GPIO_Init	48	static
-../Core/Src/main.c:325:6:Error_Handler	4	static,ignoring_inline_asm

@@ -40,7 +40,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
-#define SAMPLE_PERIOD_MS 60000U
+#define SAMPLE_PERIOD_MS 10000U
 #define BME_RETRY_MS 5000U
 
 /* USER CODE END PD */
