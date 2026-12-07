@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1040" viewBox="0 0 1200 1040" role="img" aria-labelledby="title desc">
+<title id="title">ATİ V1 NUCLEO-F302R8 bağlantı şeması</title>
+<desc id="desc">Beş MQ modülünün ADC bağlantıları, BME280 I²C bağlantısı, besleme, USB seri kayıt ve bağımsız PWM fan test devresi.</desc>
+<g font-family="Segoe UI, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1200" height="1040" rx="0" fill="#f1f6f9" stroke="none"/>
+<rect x="0" y="0" width="1200" height="132" rx="0" fill="#12263b" stroke="none"/>
+<text x="38" y="59" font-size="39" font-weight="700" fill="#fff" text-anchor="start">ATİ V1 · Bağlantı şeması</text>
+<text x="40" y="100" font-size="20" font-weight="400" fill="#cfdeeb" text-anchor="start">Elektronik burun  /  NUCLEO-F302R8</text>
+<text x="1160" y="100" font-size="17" font-weight="400" fill="#cfdeeb" text-anchor="end">Prototip önizlemesi</text>
+<rect x="32" y="151" width="1136" height="372" rx="16" fill="#fff" stroke="#cedbe5"/>
+<rect x="55" y="174" width="4" height="25" rx="2" fill="#1656a5" stroke="none"/>
+<text x="69" y="194" font-size="22" font-weight="700" fill="#12263b" text-anchor="start">MQ gaz sensörleri · ADC1</text>
+<text x="65" y="227" font-size="17" font-weight="700" fill="#465c70" text-anchor="start">MQ modülü</text>
+<text x="275" y="227" font-size="17" font-weight="700" fill="#465c70" text-anchor="start">Her AO hattı için ayrı devre</text>
+<text x="578" y="227" font-size="17" font-weight="700" fill="#465c70" text-anchor="start">NUCLEO-F302R8</text>
+<rect x="555" y="238" width="299" height="204" rx="8" fill="#edf4ff" stroke="none"/>
+<rect x="58" y="243" width="161" height="30" rx="5" fill="#f3f6f9" stroke="none"/>
+<text x="70" y="264" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">MQ-3</text>
+<text x="207" y="263" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">AO</text>
+<path d="M219 258 H289 M483 258 H555" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<circle cx="219" cy="258" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="555" cy="258" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<rect x="289" y="244" width="194" height="28" rx="5" fill="#edf4ff" stroke="#a3bee2"/>
+<text x="386" y="263" font-size="15" font-weight="700" fill="#1656a5" text-anchor="middle">Gerilim bölücü</text>
+<text x="578" y="264" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PA0</text>
+<text x="638" y="264" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">CN8-1 · A0</text>
+<text x="833" y="264" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">IN1</text>
+<rect x="58" y="284" width="161" height="30" rx="5" fill="#f3f6f9" stroke="none"/>
+<text x="70" y="305" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">MQ-4</text>
+<text x="207" y="304" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">AO</text>
+<path d="M219 299 H289 M483 299 H555" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<circle cx="219" cy="299" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="555" cy="299" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<rect x="289" y="285" width="194" height="28" rx="5" fill="#edf4ff" stroke="#a3bee2"/>
+<text x="386" y="304" font-size="15" font-weight="700" fill="#1656a5" text-anchor="middle">Gerilim bölücü</text>
+<text x="578" y="305" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PC0</text>
+<text x="638" y="305" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">CN8-6 · A5*</text>
+<text x="833" y="305" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">IN6</text>
+<rect x="58" y="325" width="161" height="30" rx="5" fill="#f3f6f9" stroke="none"/>
+<text x="70" y="346" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">MQ-5</text>
+<text x="207" y="345" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">AO</text>
+<path d="M219 340 H289 M483 340 H555" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<circle cx="219" cy="340" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="555" cy="340" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<rect x="289" y="326" width="194" height="28" rx="5" fill="#edf4ff" stroke="#a3bee2"/>
+<text x="386" y="345" font-size="15" font-weight="700" fill="#1656a5" text-anchor="middle">Gerilim bölücü</text>
+<text x="578" y="346" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PB0</text>
+<text x="638" y="346" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">CN8-4 · A3</text>
+<text x="833" y="346" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">IN11</text>
+<rect x="58" y="366" width="161" height="30" rx="5" fill="#f3f6f9" stroke="none"/>
+<text x="70" y="387" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">MQ-135</text>
+<text x="207" y="386" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">AO</text>
+<path d="M219 381 H289 M483 381 H555" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<circle cx="219" cy="381" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="555" cy="381" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<rect x="289" y="367" width="194" height="28" rx="5" fill="#edf4ff" stroke="#a3bee2"/>
+<text x="386" y="386" font-size="15" font-weight="700" fill="#1656a5" text-anchor="middle">Gerilim bölücü</text>
+<text x="578" y="387" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PA1</text>
+<text x="638" y="387" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">CN8-2 · A1</text>
+<text x="833" y="387" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">IN2</text>
+<rect x="58" y="407" width="161" height="30" rx="5" fill="#f3f6f9" stroke="none"/>
+<text x="70" y="428" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">MQ-137</text>
+<text x="207" y="427" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">AO</text>
+<path d="M219 422 H289 M483 422 H555" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<circle cx="219" cy="422" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="555" cy="422" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<rect x="289" y="408" width="194" height="28" rx="5" fill="#edf4ff" stroke="#a3bee2"/>
+<text x="386" y="427" font-size="15" font-weight="700" fill="#1656a5" text-anchor="middle">Gerilim bölücü</text>
+<text x="578" y="428" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PA4</text>
+<text x="638" y="428" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">CN8-3 · A2</text>
+<text x="833" y="428" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">IN5</text>
+<path d="M873 211 V453" fill="none" stroke="#cedbe5" stroke-width="1"/>
+<text x="893" y="228" font-size="17" font-weight="700" fill="#465c70" text-anchor="start">Gerilim bölücü</text>
+<text x="893" y="256" font-size="15" font-weight="400" fill="#1656a5" text-anchor="start">5 V AO → yaklaşık 3,0 V ADC</text>
+<text x="895" y="283" font-size="15" font-weight="700" fill="#1656a5" text-anchor="start">AO</text>
+<text x="1147" y="283" font-size="15" font-weight="700" fill="#1656a5" text-anchor="end">ADC</text>
+<path d="M897 301 H930 M996 301 H1146" fill="none" stroke="#1656a5" stroke-width="2.5"/>
+<rect x="930" y="293" width="66" height="16" rx="2" fill="#fff" stroke="#1656a5"/>
+<text x="963" y="288" font-size="14" font-weight="700" fill="#1656a5" text-anchor="middle">12 kΩ</text>
+<path d="M1018 301 V338 M1018 374 V412" fill="none" stroke="#1656a5" stroke-width="2"/>
+<rect x="1011" y="338" width="14" height="36" rx="2" fill="#fff" stroke="#1656a5"/>
+<text x="1002" y="362" font-size="14" font-weight="700" fill="#1656a5" text-anchor="end">18 kΩ</text>
+<circle cx="1018" cy="301" r="4" fill="#1656a5"/>
+<circle cx="897" cy="301" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<circle cx="1146" cy="301" r="3.6" fill="#fff" stroke="#1656a5" stroke-width="2"/>
+<path d="M1018 412 v10 m-12 0 h24 m-20 6 h16 m-11 6 h6" fill="none" stroke="#526779" stroke-width="2"/>
+<path d="M57 454 H1143" fill="none" stroke="#cedbe5" stroke-width="1"/>
+<text x="58" y="478" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">Beş MQ modülünde VCC → harici +5 V, GND → ortak GND. DO uçları boş kalır.</text>
+<text x="58" y="502" font-size="15" font-weight="400" fill="#465c70" text-anchor="start">* A5, kartın lehim köprüleri PC0'a ayarlıysa ADC girişi olarak kullanılabilir.</text>
+<rect x="32" y="543" width="551" height="240" rx="16" fill="#fff" stroke="#cedbe5"/>
+<rect x="55" y="566" width="4" height="25" rx="2" fill="#00786b" stroke="none"/>
+<text x="69" y="586" font-size="22" font-weight="700" fill="#12263b" text-anchor="start">BME280 · I²C1</text>
+<text x="62" y="616" font-size="16" font-weight="700" fill="#465c70" text-anchor="start">NUCLEO-F302R8</text>
+<text x="555" y="616" font-size="16" font-weight="700" fill="#465c70" text-anchor="end">BME280</text>
+<text x="62" y="645" font-size="17" font-weight="600" fill="#12263b" text-anchor="start">PB6 · CN10-17</text>
+<text x="555" y="645" font-size="17" font-weight="600" fill="#12263b" text-anchor="end">SCL</text>
+<path d="M230 639 H479" fill="none" stroke="#00786b" stroke-width="2.5"/>
+<circle cx="230" cy="639" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<circle cx="479" cy="639" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<text x="62" y="675" font-size="17" font-weight="600" fill="#12263b" text-anchor="start">PB9 · CN10-5</text>
+<text x="555" y="675" font-size="17" font-weight="600" fill="#12263b" text-anchor="end">SDA</text>
+<path d="M230 669 H479" fill="none" stroke="#00786b" stroke-width="2.5"/>
+<circle cx="230" cy="669" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<circle cx="479" cy="669" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<text x="62" y="705" font-size="17" font-weight="600" fill="#12263b" text-anchor="start">3,3 V · CN6-4</text>
+<text x="555" y="705" font-size="17" font-weight="600" fill="#12263b" text-anchor="end">VCC</text>
+<path d="M230 699 H479" fill="none" stroke="#a34220" stroke-width="2.5"/>
+<circle cx="230" cy="699" r="3.6" fill="#fff" stroke="#a34220" stroke-width="2"/>
+<circle cx="479" cy="699" r="3.6" fill="#fff" stroke="#a34220" stroke-width="2"/>
+<text x="62" y="735" font-size="17" font-weight="600" fill="#12263b" text-anchor="start">GND · CN6-6</text>
+<text x="555" y="735" font-size="17" font-weight="600" fill="#12263b" text-anchor="end">GND</text>
+<path d="M230 729 H479" fill="none" stroke="#526779" stroke-width="2.5"/>
+<circle cx="230" cy="729" r="3.6" fill="#fff" stroke="#526779" stroke-width="2"/>
+<circle cx="479" cy="729" r="3.6" fill="#fff" stroke="#526779" stroke-width="2"/>
+<text x="62" y="752" font-size="15" font-weight="400" fill="#465c70" text-anchor="start">CSB → 3,3 V · SDO → GND (0x76), bu uçlar varsa.</text>
+<text x="62" y="773" font-size="15" font-weight="400" fill="#465c70" text-anchor="start">Modülde yoksa SCL ve SDA’ya 3,3 V pull-up ekle.</text>
+<rect x="601" y="543" width="567" height="240" rx="16" fill="#fff" stroke="#cedbe5"/>
+<rect x="624" y="566" width="4" height="25" rx="2" fill="#a34220" stroke="none"/>
+<text x="638" y="586" font-size="22" font-weight="700" fill="#12263b" text-anchor="start">Besleme ve seri kayıt</text>
+<text x="628" y="623" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">Bilgisayar</text>
+<text x="1142" y="623" font-size="17" font-weight="700" fill="#12263b" text-anchor="end">NUCLEO / ST-LINK</text>
+<path d="M733 617 H968" fill="none" stroke="#00786b" stroke-width="2.5"/>
+<circle cx="733" cy="617" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<circle cx="968" cy="617" r="3.6" fill="#fff" stroke="#00786b" stroke-width="2"/>
+<rect x="779" y="605" width="144" height="23" rx="0" fill="#fff" stroke="none"/>
+<text x="851" y="623" font-size="16" font-weight="700" fill="#00786b" text-anchor="middle">USB / VCP</text>
+<text x="628" y="657" font-size="16" font-weight="400" fill="#465c70" text-anchor="start">USART2 · PA2 (TX), PA3 (RX) · 115200 baud</text>
+<text x="628" y="694" font-size="17" font-weight="700" fill="#a34220" text-anchor="start">Harici +5 V → MQ modülleri ve varsa 5 V fan.</text>
+<text x="628" y="722" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">Harici kaynağın eksi ucu → NUCLEO GND (CN6-6).</text>
+<text x="628" y="750" font-size="16" font-weight="400" fill="#12263b" text-anchor="start">NUCLEO USB’den beslenir. Harici +5 V’u karta verme.</text>
+<rect x="32" y="803" width="1136" height="206" rx="16" fill="#fff" stroke="#cedbe5"/>
+<rect x="55" y="826" width="4" height="25" rx="2" fill="#6a438c" stroke="none"/>
+<text x="69" y="846" font-size="22" font-weight="700" fill="#12263b" text-anchor="start">4 telli 5 V fan · bağımsız 25 kHz PWM testi</text>
+<text x="58" y="886" font-size="17" font-weight="700" fill="#12263b" text-anchor="start">PB10 / D6 · CN9-7</text>
+<path d="M58 902 H229 M305 902 H475 M395 902 V932 M395 956 V963" fill="none" stroke="#6a438c" stroke-width="2.5"/>
+<circle cx="58" cy="902" r="3.6" fill="#fff" stroke="#6a438c" stroke-width="2"/>
+<rect x="229" y="894" width="76" height="16" rx="2" fill="#fff" stroke="#6a438c"/>
+<text x="267" y="884" font-size="15" font-weight="700" fill="#6a438c" text-anchor="middle">2,2 kΩ</text>
+<rect x="388" y="932" width="14" height="24" rx="2" fill="#fff" stroke="#6a438c"/>
+<text x="378" y="952" font-size="15" font-weight="700" fill="#6a438c" text-anchor="end">10 kΩ</text>
+<path d="M395 963 v10 m-12 0 h24 m-20 6 h16 m-11 6 h6" fill="none" stroke="#526779" stroke-width="2"/>
+<circle cx="395" cy="902" r="4" fill="#6a438c"/>
+<circle cx="503" cy="902" r="28" fill="#f6effa" stroke="#6a438c" stroke-width="2"/>
+<path d="M475 902 H493 M493 885 V919 M493 896 L517 881 V863 H690 V882 H741 M493 909 L517 924 V963" fill="none" stroke="#6a438c" stroke-width="2.4"/>
+<path d="M514 923 l-11 -2 l6 -8 Z" fill="#6a438c"/>
+<path d="M517 963 v10 m-12 0 h24 m-20 6 h16 m-11 6 h6" fill="none" stroke="#526779" stroke-width="2"/>
+<text x="480" y="947" font-size="15" font-weight="700" fill="#12263b" text-anchor="end">BC337</text>
+<text x="506" y="871" font-size="14" font-weight="700" fill="#6a438c" text-anchor="end">C</text>
+<text x="460" y="893" font-size="14" font-weight="700" fill="#6a438c" text-anchor="end">B</text>
+<text x="532" y="940" font-size="14" font-weight="700" fill="#6a438c" text-anchor="start">E</text>
+<rect x="741" y="862" width="123" height="109" rx="8" fill="#f6effa" stroke="#d7c4e7"/>
+<text x="802" y="886" font-size="15" font-weight="700" fill="#6a438c" text-anchor="middle">PWM</text>
+<text x="802" y="910" font-size="20" font-weight="700" fill="#12263b" text-anchor="middle">FAN</text>
+<text x="802" y="933" font-size="15" font-weight="700" fill="#a34220" text-anchor="middle">+5 V</text>
+<text x="802" y="957" font-size="15" font-weight="700" fill="#526779" text-anchor="middle">GND</text>
+<path d="M864 928 H911" fill="none" stroke="#a34220" stroke-width="2.5"/>
+<path d="M864 952 H911" fill="none" stroke="#526779" stroke-width="2.5"/>
+<circle cx="741" cy="882" r="3.6" fill="#fff" stroke="#6a438c" stroke-width="2"/>
+<circle cx="911" cy="928" r="3.6" fill="#fff" stroke="#a34220" stroke-width="2"/>
+<circle cx="911" cy="952" r="3.6" fill="#fff" stroke="#526779" stroke-width="2"/>
+<text x="924" y="934" font-size="16" font-weight="700" fill="#a34220" text-anchor="start">Harici +5 V</text>
+<text x="924" y="958" font-size="16" font-weight="700" fill="#526779" text-anchor="start">Ortak GND</text>
+<text x="924" y="980" font-size="15" font-weight="400" fill="#465c70" text-anchor="start">TACH boş</text>
+<text x="605" y="990" font-size="15" font-weight="400" fill="#465c70" text-anchor="start">Fan PWM girişinde dahili pull-up varsayılır.</text>
+<text x="39" y="1030" font-size="14" font-weight="400" fill="#465c70" text-anchor="start">Kaynaklar · F302R8_AtiV1 / ATI_Fan_Test / ST UM1724</text>
+</g>
+</svg>
